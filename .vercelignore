@@ -1,0 +1,11 @@
+# Upload only the application and build inputs. Excludes instructor test.asm,
+# tests, reference PDFs/images, local credentials, and generated outputs.
+/*
+!app
+!lib
+!package.json
+!package-lock.json
+!next.config.ts
+!next-env.d.ts
+!tsconfig.json
+!vercel.json
